@@ -45,7 +45,7 @@ Retrieve bean from spring container :
 ```
 Coach theCoach = context.getBean("myCoach", Coach.class);
 ```
-**Syntax: 
+**Syntax:** 
 ```
-context.getBean(beanId, interfaceName that BaseballCoach class implements)**
+context.getBean(beanId, interfaceName that BaseballCoach class implements)
 ``` 
