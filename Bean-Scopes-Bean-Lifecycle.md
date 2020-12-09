@@ -253,3 +253,38 @@ Class Name: TennisCoach
 Default Bean Id: tennisCoach
 If bean id is not specified while @Component Annotation is mentioned, it assumes default beanId.
 ***
+
+## Implementation using Annotations:
+   Explicitly Specify Bean Scope
+```
+@Component
+@Scope("singleton")
+public class TennisCoach implements Coach { 
+    ... 
+}
+```
+
+### Init method configuration
+```
+@Component 
+public class TennisCoach implements Coach { 
+    @PostConstruct public void doMyStartupStuff() { … } 
+    ... 
+}
+```
+
+### Destroy: method configuration
+```
+@Component public class TennisCoach implements Coach {
+ @PreDestroy 
+  public void doMyCleanupStuff() { … } 
+  .. 
+}
+
+
+Development Process
+1. Deﬁne your methods for init and destroy 
+2. Add annotations: @PostConstruct and @PreDestroy
+
+
+
