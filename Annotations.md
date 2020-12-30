@@ -1,5 +1,5 @@
 The following listing (from src/main/java/com/example/schedulingtasks/SchedulingTasksApplication.java) shows the application class:
-'''
+```
 package com.example.schedulingtasks;
 
 import org.springframework.boot.SpringApplication;
@@ -8,13 +8,13 @@ import org.springframework.scheduling.annotation.EnableScheduling;
 
 @SpringBootApplication
 @EnableScheduling
-  public class SchedulingTasksApplication {
+public class SchedulingTasksApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(SchedulingTasksApplication.class);
 	}
 }
-'''
+```
 
 Here: 
 **@SpringBootApplication** is a convenience annotation that adds all of the following:
