@@ -65,3 +65,5 @@ You use com.foobar because you have CustomerRepository in the same package. The 
 That scenario is also the reason why CrudRepository and PagingAndSortingRepository carry this annotation as well. If the package scanning picked those up by accident (because you've accidentally configured it this way) the bootstrap would fail.
 
 Long story short: use the annotation to prevent repository interfaces from being picked up as candidates to end up as repository bean instances eventually.
+
+**@Audited **- Spring Data provides sophisticated support to transparently keep track of who created or changed an entity and the point in time this happened. To benefit from that functionality you have to equip your entity classes with auditing metadata that can be defined either using annotations or by implementing an interface.
